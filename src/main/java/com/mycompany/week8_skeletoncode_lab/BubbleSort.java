@@ -14,10 +14,13 @@ public class BubbleSort {
         int outer, inner, temp;
         for (outer = size - 1; outer > 0; outer--) { // counting down
             for (inner = 0; inner < outer; inner++) { // bubbling up
-                //ToDo 3: complete this algorithm, test it, provide its time complexity
+                if (arr[inner] > arr[inner + 1])
+                {
+                    int temp = arr[inner];
+                    arr[inner] = arr[inner + 1];
+                    arr[inner + 1] = temp;
+                }
             }
         }
     }
-    
-    
 }
