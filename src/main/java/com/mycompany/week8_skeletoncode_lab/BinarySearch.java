@@ -27,7 +27,10 @@ public class BinarySearch {
         }
         return index;
     }
-    //ToDo 2: Call the above method and test the algorithm  
-    // provide time and space analysis 
-
+    public static void main(String[] args)
+    {
+        int[] list = {1, 4, 9, 15, 28, 123};
+        int index = runBinarySearchIteratively(list, 9, 0, 5); // should return 2
+        // this algorithm runs at log2(n)
+    }
 }
